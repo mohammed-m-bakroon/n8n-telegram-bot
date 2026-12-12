@@ -113,4 +113,4 @@ n8n-telegram-bot/
 
 ## Author
 
-**Mohammed** ([@mohammed-m-bakroon](https://github.com/mohammed-m-bakroon)), backend developer specializing in Laravel and AI workflow automation with n8n.
+**Mohammed Bakroon** ([@mohammed-m-bakroon](https://github.com/mohammed-m-bakroon)), backend developer specializing in Laravel and AI workflow automation with n8n. More work in my [portfolio](https://mohammed-mostafa-bakroon-portofolio.netlify.app/).
